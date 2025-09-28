@@ -27,6 +27,9 @@ Content-Type: application/json
   "password": "yourpassword"
 }
 ```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/360052d0-ed5c-4738-bdd1-4e2cd6ade72a" />
+### Check user in database after register
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7830c432-a4ca-47f7-9251-8fa57414cae0" />
 
 ### Login
 ```
@@ -38,18 +41,23 @@ Content-Type: application/json
   "password": "yourpassword"
 }
 ```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/06e33a52-d531-4321-9ffc-c922da1f3552" />
+### Check cookie after login
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/50f0fa54-8839-4c07-a166-0df9c5de7f2d" />
 
 ### View Profile (Protected)
 ```
 GET /auth/profile
 ```
 *Note: Must be logged in first*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26ed170a-1af8-4c8d-b10b-fabba6367fda" />
 
 ### Logout
 ```
 GET /auth/logout
 ```
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5a3fdc05-6c72-4c61-90bd-c87a50a132a6" />
+##
 ## How It Works
 1. **Register** creates user with hashed password
 2. **Login** uses Passport.js local strategy to authenticate
